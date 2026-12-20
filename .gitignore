@@ -1,0 +1,11 @@
+# Large or regenerable; see setup-tools.sh and extract-input.sh
+/tools/
+/downloads/tools/
+/input/
+/tmp/
+/tmp-*/
+/home/
+/home-*/
+!/home-lpt/
+/home-lpt/*
+!/home-lpt/ghidra-checkpoints/

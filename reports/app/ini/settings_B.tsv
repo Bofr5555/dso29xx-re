@@ -1,0 +1,488 @@
+line	key	occ	input/dso29xxb/dso29xx_cab/Dso29xx.ini	input/dso29xxb/dso29xx_cab/default.ini	input/dso29xxb0070814/dso29xx_cab/Dso29xx.ini
+1	Model	1	Dso29xx00	Dso29xx00	Dso29xx00
+2	AutoSavesetting	1	0	0	0
+3	AutoLoadsetting	1	0	0	0
+5	dso29left	1	-60	-60	-48
+7	dso29top	1	-60	-60	-48
+9	dso29width	1	15480	15480	12384
+11	dso29height	1	11190	11190	9312
+13	form2left	1	3000	690	708
+15	form2top	1	6300	2910	2988
+17	Cp_val(0)	1	1	1	1
+19	P_attn(0)	1	1	1	1
+21	Div(0)	1	3	3	3
+23	S_val(0)	1	6	6	6
+25	VOffDex(0)	1	128	128	128
+28	Cp_val(1)	1	1	1	1
+30	P_attn(1)	1	1	1	1
+32	Div(1)	1	3	3	3
+34	S_val(1)	1	6	6	6
+36	VOffDex(1)	1	128	128	128
+39	Cp_val(2)	1	1	1	1
+41	P_attn(2)	1	1	1	1
+43	Div(2)	1	3	3	3
+45	S_val(2)	1	6	6	6
+47	VOffDex(2)	1	128	128	128
+50	Cp_val(3)	1	1	1	1
+52	P_attn(3)	1	1	1	1
+54	Div(3)	1	3	3	3
+56	S_val(3)	1	6	6	6
+58	VOffDex(3)	1	128	128	128
+61	TrigCh	1	0	0	0
+63	Trigsource	1	0	0	0
+65	TrigSlop(ACH0)	1	0	0	0
+67	TrigSlop(ACH1)	1	0	0	0
+69	TrigSlop(ACH2)	1	0	0	0
+71	TrigSlop(ACH3)	1	0	0	0
+73	TrigSlop(ACH4)	1	0	0	0
+75	TrigSlop(ACH5)	1	0	0	0
+77	TrigSlop(ACH6)	1	0	0	0
+79	TrigSlop(ACH7)	1	0	0	0
+81	TrigSlop(chlogic)	1	0	0	0
+83	TrigSlop(chlogic1)	1	0	0	0
+85	TrigSlop(chlogic2)	1	0	0	0
+87	TrigSlop(chlogic3)	1	0	0	0
+89	TrigWd1A	1	110	110	110
+91	TrigWd1B	1	0	0	0
+93	TrigWd2A	1	110	110	110
+95	TrigWd2B	1	0	0	0
+97	TrigWd3A	1	110	110	110
+99	TrigWd3B	1	0	0	0
+101	TrigWd4A	1	110	110	110
+103	TrigWd4B	1	0	0	0
+105	v_tshd	1	30	30	30
+107	v_tshd2	1	30	30	30
+109	v_tshd3	1	0	0	0
+111	v_tshd4	1	0	0	0
+114	Capture	1	2	2	2
+116	Depth	1	9	7	7
+118	onechannel	1	0	0	0
+120	Rate	1	8	8	8
+122	Rate0	1	2	-1	-1
+124	Rate1	1	8	-1	-1
+126	Rate2	1	5	-1	-1
+128	Rate3	1	7	-1	-1
+130	Rate4	1	6	-1	-1
+132	ABuflen	1	3	1	1
+134	tridelay	1	0	0	0
+136	object	1	0	2	2
+138	Zoom	1	5	5	5
+140	Adjaddr	1	0	0	0
+142	MAdjaddr	1	0	0	0
+144	CursorA position	1	240942	80	80
+146	CursorB position	1	477744	560	560
+148	CursorT position	1	320	320	320
+150	Screen  position	1	240642	0	0
+152	V1 position	1	10	10	10
+154	V2  position	1	242	242	242
+156	Chname  position	1	0	0	0
+158	CursorT delay	1	16777216	16777216	16777216
+160	NAME_A1	1	A1	A1	A1
+162	CHA1	1	1	1	1
+164	BACKCHA1	1	0	0	0
+166	NAME_A2	1	A2	A2	A2
+168	CHA2	1	1	1	1
+170	BACKCHA2	1	0	0	0
+172	NAME_A3	1	A3	A3	A3
+174	CHA3	1	1	1	1
+176	BACKCHA3	1	0	0	0
+178	NAME_A4	1	A4	A4	A4
+180	CHA4	1	1	1	1
+182	BACKCHA4	1	0	0	0
+184	NAME_A5	1	A5	A5	A5
+186	CHA5	1	1	1	1
+188	BACKCHA5	1	0	0	0
+190	NAME_A6	1	A6	A6	A6
+192	CHA6	1	1	1	1
+194	BACKCHA6	1	0	0	0
+196	NAME_A7	1	A7	A7	A7
+198	CHA7	1	1	1	1
+200	BACKCHA7	1	0	0	0
+202	NAME_A8	1	A8	A8	A8
+204	CHA8	1	1	1	1
+206	BACKCHA8	1	0	0	0
+208	Ch_D0	1	Hexdecimal	Hexdecimal	Hexdecimal
+210	Ch_D1	1	Decimal	Decimal	Decimal
+212	Ch_D2	1	ASCII	ASCII	ASCII
+214	Ch_D3	1	Binary	Binary	Binary
+216	Ch_D4	1	Chan D 0	Chan D 0	Chan D 0
+218	Ch_D5	1	Chan D 1	Chan D 1	Chan D 1
+220	Ch_D6	1	Chan D 2	Chan D 2	Chan D 2
+222	Ch_D7	1	Chan D 3	Chan D 3	Chan D 3
+224	Ch_D8	1	Chan D 4	Chan D 4	Chan D 4
+226	Ch_D9	1	Chan D 5	Chan D 5	Chan D 5
+228	Ch_D10	1	Chan D 6	Chan D 6	Chan D 6
+230	Ch_D11	1	Chan D 7	Chan D 7	Chan D 7
+232	Ch_D12	1	Chan D 8	Chan D 8	Chan D 8
+234	Ch_D13	1	Chan D 9	Chan D 9	Chan D 9
+236	Ch_D14	1	Chan D 10	Chan D 10	Chan D 10
+238	Ch_D15	1	Chan D 11	Chan D 11	Chan D 11
+240	Ch_D16	1	Chan D 12	Chan D 12	Chan D 12
+242	Ch_D17	1	Chan D 13	Chan D 13	Chan D 13
+244	Ch_D18	1	Chan D 14	Chan D 14	Chan D 14
+246	Ch_D19	1	Chan D 15	Chan D 15	Chan D 15
+248	object	2	2	2	2
+250	Zoom	2	5	5	5
+252	Adjaddr	2	0	0	0
+254	MAdjaddr	2	0	0	0
+256	CursorA position	2	80	80	80
+258	CursorB position	2	560	560	560
+260	CursorT position	2	320	320	320
+262	Screen  position	2	0	0	0
+264	V1 position	2	10	10	10
+266	V2  position	2	242	242	242
+268	Chname  position	2	0	0	0
+270	CursorT delay	2	16777216	16777216	16777216
+272	NAME_A1	2	A1	A1	A1
+274	CHA1	2	1	1	1
+276	BACKCHA1	2	0	0	0
+278	NAME_A2	2	A2	A2	A2
+280	CHA2	2	1	1	1
+282	BACKCHA2	2	0	0	0
+284	NAME_A3	2	A3	A3	A3
+286	CHA3	2	1	1	1
+288	BACKCHA3	2	0	0	0
+290	NAME_A4	2	A4	A4	A4
+292	CHA4	2	1	1	1
+294	BACKCHA4	2	0	0	0
+296	NAME_A5	2	A5	A5	A5
+298	CHA5	2	1	1	1
+300	BACKCHA5	2	0	0	0
+302	NAME_A6	2	A6	A6	A6
+304	CHA6	2	1	1	1
+306	BACKCHA6	2	0	0	0
+308	NAME_A7	2	A7	A7	A7
+310	CHA7	2	1	1	1
+312	BACKCHA7	2	0	0	0
+314	NAME_A8	2	A8	A8	A8
+316	CHA8	2	1	1	1
+318	BACKCHA8	2	0	0	0
+320	Ch_D0	2	Hexdecimal	Hexdecimal	Hexdecimal
+322	Ch_D1	2	Decimal	Decimal	Decimal
+324	Ch_D2	2	ASCII	ASCII	ASCII
+326	Ch_D3	2	Binary	Binary	Binary
+328	Ch_D4	2	Chan D 0	Chan D 0	Chan D 0
+330	Ch_D5	2	Chan D 1	Chan D 1	Chan D 1
+332	Ch_D6	2	Chan D 2	Chan D 2	Chan D 2
+334	Ch_D7	2	Chan D 3	Chan D 3	Chan D 3
+336	Ch_D8	2	Chan D 4	Chan D 4	Chan D 4
+338	Ch_D9	2	Chan D 5	Chan D 5	Chan D 5
+340	Ch_D10	2	Chan D 6	Chan D 6	Chan D 6
+342	Ch_D11	2	Chan D 7	Chan D 7	Chan D 7
+344	Ch_D12	2	Chan D 8	Chan D 8	Chan D 8
+346	Ch_D13	2	Chan D 9	Chan D 9	Chan D 9
+348	Ch_D14	2	Chan D 10	Chan D 10	Chan D 10
+350	Ch_D15	2	Chan D 11	Chan D 11	Chan D 11
+352	Ch_D16	2	Chan D 12	Chan D 12	Chan D 12
+354	Ch_D17	2	Chan D 13	Chan D 13	Chan D 13
+356	Ch_D18	2	Chan D 14	Chan D 14	Chan D 14
+358	Ch_D19	2	Chan D 15	Chan D 15	Chan D 15
+360	object	3	0	0	0
+362	Zoom	3	0	0	0
+364	Adjaddr	3	0	0	0
+366	MAdjaddr	3	0	0	0
+368	CursorA position	3	0	0	0
+370	CursorB position	3	0	0	0
+372	CursorT position	3	320	320	320
+374	Screen  position	3	0	0	0
+376	V1 position	3	0	0	0
+378	V2  position	3	0	0	0
+380	Chname  position	3	0	0	0
+382	CursorT delay	3	16777216	16777216	16777216
+384	NAME_A1	3	A1	A1	A1
+386	CHA1	3	1	1	1
+388	BACKCHA1	3	0	0	0
+390	NAME_A2	3	A2	A2	A2
+392	CHA2	3	1	1	1
+394	BACKCHA2	3	0	0	0
+396	NAME_A3	3	A3	A3	A3
+398	CHA3	3	1	1	1
+400	BACKCHA3	3	0	0	0
+402	NAME_A4	3	A4	A4	A4
+404	CHA4	3	1	1	1
+406	BACKCHA4	3	0	0	0
+408	NAME_A5	3	A5	A5	A5
+410	CHA5	3	1	1	1
+412	BACKCHA5	3	0	0	0
+414	NAME_A6	3	A6	A6	A6
+416	CHA6	3	1	1	1
+418	BACKCHA6	3	0	0	0
+420	NAME_A7	3	A7	A7	A7
+422	CHA7	3	1	1	1
+424	BACKCHA7	3	0	0	0
+426	NAME_A8	3	A8	A8	A8
+428	CHA8	3	1	1	1
+430	BACKCHA8	3	0	0	0
+432	Ch_D0	3	Hexdecimal	Hexdecimal	Hexdecimal
+434	Ch_D1	3	Decimal	Decimal	Decimal
+436	Ch_D2	3	ASCII	ASCII	ASCII
+438	Ch_D3	3	Binary	Binary	Binary
+440	Ch_D4	3	Chan D 0	Chan D 0	Chan D 0
+442	Ch_D5	3	Chan D 1	Chan D 1	Chan D 1
+444	Ch_D6	3	Chan D 2	Chan D 2	Chan D 2
+446	Ch_D7	3	Chan D 3	Chan D 3	Chan D 3
+448	Ch_D8	3	Chan D 4	Chan D 4	Chan D 4
+450	Ch_D9	3	Chan D 5	Chan D 5	Chan D 5
+452	Ch_D10	3	Chan D 6	Chan D 6	Chan D 6
+454	Ch_D11	3	Chan D 7	Chan D 7	Chan D 7
+456	Ch_D12	3	Chan D 8	Chan D 8	Chan D 8
+458	Ch_D13	3	Chan D 9	Chan D 9	Chan D 9
+460	Ch_D14	3	Chan D 10	Chan D 10	Chan D 10
+462	Ch_D15	3	Chan D 11	Chan D 11	Chan D 11
+464	Ch_D16	3	Chan D 12	Chan D 12	Chan D 12
+466	Ch_D17	3	Chan D 13	Chan D 13	Chan D 13
+468	Ch_D18	3	Chan D 14	Chan D 14	Chan D 14
+470	Ch_D19	3	Chan D 15	Chan D 15	Chan D 15
+472	object	4	0	0	0
+474	Zoom	4	0	0	0
+476	Adjaddr	4	0	0	0
+478	MAdjaddr	4	0	0	0
+480	CursorA position	4	0	0	0
+482	CursorB position	4	0	0	0
+484	CursorT position	4	320	320	320
+486	Screen  position	4	0	0	0
+488	V1 position	4	0	0	0
+490	V2  position	4	0	0	0
+492	Chname  position	4	0	0	0
+494	CursorT delay	4	16777216	16777216	16777216
+496	NAME_A1	4	A1	A1	A1
+498	CHA1	4	1	1	1
+500	BACKCHA1	4	0	0	0
+502	NAME_A2	4	A2	A2	A2
+504	CHA2	4	1	1	1
+506	BACKCHA2	4	0	0	0
+508	NAME_A3	4	A3	A3	A3
+510	CHA3	4	1	1	1
+512	BACKCHA3	4	0	0	0
+514	NAME_A4	4	A4	A4	A4
+516	CHA4	4	1	1	1
+518	BACKCHA4	4	0	0	0
+520	NAME_A5	4	A5	A5	A5
+522	CHA5	4	1	1	1
+524	BACKCHA5	4	0	0	0
+526	NAME_A6	4	A6	A6	A6
+528	CHA6	4	1	1	1
+530	BACKCHA6	4	0	0	0
+532	NAME_A7	4	A7	A7	A7
+534	CHA7	4	1	1	1
+536	BACKCHA7	4	0	0	0
+538	NAME_A8	4	A8	A8	A8
+540	CHA8	4	1	1	1
+542	BACKCHA8	4	0	0	0
+544	Ch_D0	4	Hexdecimal	Hexdecimal	Hexdecimal
+546	Ch_D1	4	Decimal	Decimal	Decimal
+548	Ch_D2	4	ASCII	ASCII	ASCII
+550	Ch_D3	4	Binary	Binary	Binary
+552	Ch_D4	4	Chan D 0	Chan D 0	Chan D 0
+554	Ch_D5	4	Chan D 1	Chan D 1	Chan D 1
+556	Ch_D6	4	Chan D 2	Chan D 2	Chan D 2
+558	Ch_D7	4	Chan D 3	Chan D 3	Chan D 3
+560	Ch_D8	4	Chan D 4	Chan D 4	Chan D 4
+562	Ch_D9	4	Chan D 5	Chan D 5	Chan D 5
+564	Ch_D10	4	Chan D 6	Chan D 6	Chan D 6
+566	Ch_D11	4	Chan D 7	Chan D 7	Chan D 7
+568	Ch_D12	4	Chan D 8	Chan D 8	Chan D 8
+570	Ch_D13	4	Chan D 9	Chan D 9	Chan D 9
+572	Ch_D14	4	Chan D 10	Chan D 10	Chan D 10
+574	Ch_D15	4	Chan D 11	Chan D 11	Chan D 11
+576	Ch_D16	4	Chan D 12	Chan D 12	Chan D 12
+578	Ch_D17	4	Chan D 13	Chan D 13	Chan D 13
+580	Ch_D18	4	Chan D 14	Chan D 14	Chan D 14
+582	Ch_D19	4	Chan D 15	Chan D 15	Chan D 15
+585	User color 0	1	16777215	16777215	16777215
+587	User color 1	1	14737632	14737632	14737632
+589	User color 2	1	-2147483633	-2147483633	-2147483633
+591	User color 3	1	8421504	8421504	8421504
+593	User color 4	1	4210752	4210752	4210752
+595	User color 5	1	0	0	0
+597	User color 6	1	12632319	12632319	12632319
+599	User color 7	1	8421631	8421631	8421631
+601	User color 8	1	255	255	255
+603	User color 9	1	192	192	192
+605	User color 10	1	128	128	128
+607	User color 11	1	64	64	64
+609	User color 12	1	12640511	12640511	12640511
+611	User color 13	1	8438015	8438015	8438015
+613	User color 14	1	33023	33023	33023
+615	User color 15	1	16576	16576	16576
+617	User color 16	1	16576	16576	16576
+619	User color 17	1	4210816	4210816	4210816
+621	User color 18	1	12648447	12648447	12648447
+623	User color 19	1	8454143	8454143	8454143
+625	User color 20	1	65535	65535	65535
+627	User color 21	1	49344	49344	49344
+629	User color 22	1	32896	32896	32896
+631	User color 23	1	16448	16448	16448
+633	User color 24	1	12648384	12648384	12648384
+635	User color 25	1	8454016	8454016	8454016
+637	User color 26	1	65280	65280	65280
+639	User color 27	1	49152	49152	49152
+641	User color 28	1	32768	32768	32768
+643	User color 29	1	16384	16384	16384
+645	User color 30	1	16777152	16777152	16777152
+647	User color 31	1	16777088	16777088	16777088
+649	User color 32	1	16776960	16776960	16776960
+651	User color 33	1	12632064	12632064	12632064
+653	User color 34	1	8421376	8421376	8421376
+655	User color 35	1	4210688	4210688	4210688
+657	User color 36	1	16761024	16761024	16761024
+659	User color 37	1	16744576	16744576	16744576
+661	User color 38	1	16711680	16711680	16711680
+663	User color 39	1	12582912	12582912	12582912
+665	User color 40	1	8388608	8388608	8388608
+667	User color 41	1	4194304	4194304	4194304
+669	User color 42	1	16761087	16761087	16761087
+671	User color 43	1	16744703	16744703	16744703
+673	User color 44	1	16711935	16711935	16711935
+675	User color 45	1	12583104	12583104	12583104
+677	User color 46	1	8388736	8388736	8388736
+679	User color 47	1	4194368	4194368	4194368
+681	Scolor 0	1	8421504	8421504	8421504
+683	Scolor 1	1	16777152	16777152	16777152
+685	Scolor 2	1	16761087	16761087	16761087
+687	Scolor 3	1	12640511	12640511	12640511
+689	Scolor 4	1	8421631	8421631	8421631
+691	Scolor 5	1	255	255	255
+693	Scolor 6	1	16777215	16777215	16777215
+695	Scolor 7	1	12632256	12632256	12632256
+697	Scolor 8	1	12632319	12632319	12632319
+699	Scolor 9	1	255	255	255
+701	Scolor 10	1	12640511	12640511	12640511
+703	Scolor 11	1	12648447	12648447	12648447
+705	Scolor 12	1	65535	65535	65535
+707	Scolor 13	1	12648384	12648384	12648384
+709	Scolor 14	1	65280	65280	65280
+711	Scolor 15	1	16777152	16777152	16777152
+713	Scolor 16	1	16776960	16776960	16776960
+715	Scolor 17	1	16761024	16761024	16761024
+717	Scolor 18	1	16711680	16711680	16711680
+719	Scolor 19	1	16761087	16761087	16761087
+721	Scolor 20	1	16711935	16711935	16711935
+723	Scolor 21	1	8454016	8454016	8454016
+725	Scolor 22	1	12632256	12632256	12632256
+727	Scolor 23	1	255	255	255
+729	Scolor 24	1	49344	49344	49344
+731	Scolor 25	1	16777088	16777088	16777088
+733	Scolor 26	1	0	0	0
+735	Scolor 27	1	0	0	0
+737	Scolor 28	1	0	0	0
+739	Scolor 29	1	0	0	0
+741	Scolor 30	1	0	0	0
+743	Scolor 31	1	0	0	0
+745	Scolor 32	1	0	0	0
+747	Scolor 33	1	0	0	0
+749	Scolor 34	1	0	0	0
+751	Scolor 35	1	0	0	0
+753	Scolor 36	1	0	0	0
+755	Scolor 37	1	0	0	0
+757	Scolor 38	1	0	0	0
+759	Scolor 39	1	0	0	0
+761	Scolor 40	1	0	0	0
+763	Scolor 41	1	0	0	0
+765	Scolor 42	1	0	0	0
+767	Scolor 43	1	0	0	0
+769	Scolor 44	1	0	0	0
+771	Scolor 45	1	0	0	0
+773	Scolor 46	1	0	0	0
+775	Scolor 47	1	0	0	0
+777	Scolor 48	1	0	0	0
+779	Scolor 49	1	0	0	0
+781	Scolor 50	1	0	0	0
+783	Scolor 51	1	0	0	0
+785	Scolor 52	1	0	0	0
+787	Scolor 53	1	0	0	0
+789	Scolor 423	1	8438015	8438015	8438015
+791	Scolor 424	1	65535	65535	65535
+793	Scolor 425	1	16776960	16776960	16776960
+795	Scolor 426	1	16711935	16711935	16711935
+797	Scolor 427	1	65280	65280	65280
+799	Scolor 428	1	14737632	14737632	14737632
+801	Scolor 429	1	12648447	12648447	12648447
+803	Scolor 430	1	12640511	12640511	12640511
+805	Scolor 525	1	16761087	16761087	16761087
+807	Scolor 526	1	16777152	16777152	16777152
+809	Scolor 527	1	12648447	12648447	12648447
+811	Scolor 528	1	12640511	12640511	12640511
+813	Scolor 529	1	14737632	14737632	14737632
+815	Scolor 530	1	255	255	255
+817	Scolor 531	1	65280	65280	65280
+819	Scolor 532	1	12632064	12632064	12632064
+821	Scolor(541)	1	12632256	12632256	12632256
+823	Scolor(542)	1	8388608	8388608	8388608
+826	Trans32	1	1	1	1
+828	Trans 36	1	1	1	1
+830	Trans 37	1	1	1	1
+832	Trans 38	1	1	1	1
+834	Trans 39	1	1	1	1
+836	Trans 0	1	0	0	0
+838	Trans 1	1	0	0	0
+840	Trans 2	1	0	0	0
+842	Trans 3	1	0	0	0
+844	Trans 4	1	0	0	0
+846	Trans 5	1	0	0	0
+848	Trans 6	1	0	0	0
+850	Trans 7	1	0	0	0
+852	Trans 16	1	0	0	0
+854	Trans 17	1	0	0	0
+856	Trans 18	1	0	0	0
+858	Trans 19	1	0	0	0
+860	Trans 20	1	0	0	0
+862	Trans 21	1	0	0	0
+864	Trans 22	1	0	0	0
+866	Trans 23	1	0	0	0
+869	Trigger word0	1	XXXXXXXX	XXXXXXXX	XXXXXXXX
+871	Trigger word1	1	XXXXXXXX	XXXXXXXX	XXXXXXXX
+873	PARA_TALL_WIDE check	1	False	False	False
+875	PARA_TALL_WIDE check	2	True	False	False
+877	tool bar	1	False	False	False
+879	status bar	1	False	False	False
+881	grid	1	True	True	True
+883	time	1	True	True	True
+885	sample	1	False	False	False
+887	sample	2	False	False	False
+889	mnuInternal	1	True	True	True
+891	mnurising	1	False	False	False
+893	mnurising	2	False	False	False
+895	data2timing	1	False	False	False
+897	data2timingbyauto	1	False	False	False
+899	munTiming	1	True	True	True
+901	munTiming	2	False	False	False
+903	munTiming	3	''	''	''
+905	munTiming	4	''	''	''
+907	timingline	1	True	True	True
+909	timingdot	1	False	False	False
+911	timinglinedot	1	False	False	False
+913	thickness	1	True	True	True
+915	thickness	2	False	False	False
+917	thickness	3	False	False	False
+919	interpolatefilter	1	False	False	False
+921	timingpersistence	1	False	False	False
+923	refreshscreen	1	False	False	False
+925	CheckA1	1	0	0	0
+927	CheckA2	1	0	0	0
+929	CheckA1	2	0	0	0
+931	CheckA2	2	0	0	0
+933	CheckA1	3	0	0	0
+935	CheckA2	3	0	0	0
+937	CheckA1	4	0	0	0
+939	CheckA2	4	0	0	0
+941	CheckA1	5	0	0	0
+943	CheckA2	5	0	0	0
+945	CheckA1	6	0	0	0
+947	CheckA2	6	0	0	0
+949	CheckA1	7	0	0	0
+951	CheckA2	7	0	0	0
+953	CheckA1	8	0	0	0
+955	CheckA2	8	0	0	0
+957	CheckA1	9	0	0	0
+959	CheckA2	9	0	0	0
+961	CheckA1	10	0	0	0
+963	CheckA2	10	0	0	0
+965	CheckA1	11	0	0	0
+967	CheckA2	11	0	0	0
+969	CheckA1	12	0	0	0
+971	CheckA2	12	0	0	0
+973	Option1	1	True	True	True
+975	Option1	2	False	False	False
+977	Option1	3	False	False	False
+979	Option1	4	True	True	True

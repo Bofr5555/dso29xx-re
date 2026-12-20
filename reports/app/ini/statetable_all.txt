@@ -1,0 +1,50 @@
+=== input/dso29xxb/dso29xx_cab/Dso29xx.ini
+'statedis' at line 1584 = 'False'
+pattern width 16, records 1024, record lines 26, ends before line 28210 ('searchgroup')
+code value histogram: {48: 2, 0: 45, 255: 16336, 49: 1}
+rec    0 line 1586: pat=XXXXXXXXXXXXXXX0 label='/read' codes=[48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='/READ   '
+rec    1 line 1612: pat=XXXXXXXXXXXXXXXX label='' codes=[255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255] chars='/WRITE  '
+rec    2 line 1638: pat=XXXXXXXXXXXXXXXX label='' codes=[255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255] chars='RESET   '
+rec    4 line 1690: pat=XXXXXXXXXXXXXX0X label='/WRITE' codes=[0, 48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='        '
+rec    8 line 1794: pat=XXXXXXXXXXXXX1XX label='RESET' codes=[0, 0, 49, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='        '
+searchgroup section: ['searchgroup', 'XXXXXXXXXXXXXXXX', ' 8 ', 'XX', '', ' 9 ', 'XX', '', ' 10 ', 'XX', '', ' 11 ', 'XX', ' 0 ', 'Chan D 0']
+=== input/dso29xxb/dso29xx_cab/default.ini
+'statedis' at line 1584 = 'False'
+pattern width 16, records 1024, record lines 26, ends before line 28210 ('searchgroup')
+code value histogram: {48: 2, 0: 45, 255: 16336, 49: 1}
+rec    0 line 1586: pat=XXXXXXXXXXXXXXX0 label='/read' codes=[48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='/READ   '
+rec    1 line 1612: pat=XXXXXXXXXXXXXXXX label='' codes=[255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255] chars='/WRITE  '
+rec    2 line 1638: pat=XXXXXXXXXXXXXXXX label='' codes=[255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255] chars='RESET   '
+rec    4 line 1690: pat=XXXXXXXXXXXXXX0X label='/WRITE' codes=[0, 48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='        '
+rec    8 line 1794: pat=XXXXXXXXXXXXX1XX label='RESET' codes=[0, 0, 49, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='        '
+searchgroup section: ['searchgroup', 'XXXXXXXXXXXXXXXX', ' 8 ', 'XX', '', ' 9 ', 'XX', '', ' 10 ', 'XX', '', ' 11 ', 'XX', ' 0 ', 'Chan D 0']
+=== input/dso29xxb0070814/dso29xx_cab/Dso29xx.ini
+'statedis' at line 1584 = 'False'
+pattern width 16, records 1024, record lines 26, ends before line 28210 ('searchgroup')
+code value histogram: {48: 2, 0: 45, 255: 16336, 49: 1}
+rec    0 line 1586: pat=XXXXXXXXXXXXXXX0 label='/read' codes=[48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='/READ   '
+rec    1 line 1612: pat=XXXXXXXXXXXXXXXX label='' codes=[255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255] chars='/WRITE  '
+rec    2 line 1638: pat=XXXXXXXXXXXXXXXX label='' codes=[255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255] chars='RESET   '
+rec    4 line 1690: pat=XXXXXXXXXXXXXX0X label='/WRITE' codes=[0, 48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='        '
+rec    8 line 1794: pat=XXXXXXXXXXXXX1XX label='RESET' codes=[0, 0, 49, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='        '
+searchgroup section: ['searchgroup', 'XXXXXXXXXXXXXXXX', ' 8 ', 'XX', '', ' 9 ', 'XX', '', ' 10 ', 'XX', '', ' 11 ', 'XX', ' 0 ', 'Chan D 0']
+=== input/dso29xxa_b/dso79xx_cab/Dso59xx.ini
+'statedis' at line 2740 = 'False'
+pattern width 24, records 1024, record lines 34, ends before line 37558 ('searchgroup')
+code value histogram: {48: 2, 0: 69, 255: 24504, 49: 1}
+rec    0 line 2742: pat=XXXXXXXXXXXXXXXXXXXXXXX0 label='/read' codes=[48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='/READ   '
+rec    1 line 2776: pat=XXXXXXXXXXXXXXXXXXXXXXXX label='' codes=[255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255] chars='/WRITE  '
+rec    2 line 2810: pat=XXXXXXXXXXXXXXXXXXXXXXXX label='' codes=[255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255] chars='RESET   '
+rec    4 line 2878: pat=XXXXXXXXXXXXXXXXXXXXXX0X label='/WRITE' codes=[0, 48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='        '
+rec    8 line 3014: pat=XXXXXXXXXXXXXXXXXXXXX1XX label='RESET' codes=[0, 0, 49, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='        '
+searchgroup section: ['searchgroup', 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', ' 8 ', 'XX', '', ' 9 ', 'XX', '', ' 10 ', 'XX', '', ' 11 ', 'XX', ' 0 ', 'Chan LA 0']
+=== input/dso29xxa_b/dso79xx_cab/default.ini
+'statedis' at line 2740 = 'False'
+pattern width 24, records 1024, record lines 34, ends before line 37558 ('searchgroup')
+code value histogram: {48: 2, 0: 69, 255: 24504, 49: 1}
+rec    0 line 2742: pat=XXXXXXXXXXXXXXXXXXXXXXX0 label='/read' codes=[48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='/READ   '
+rec    1 line 2776: pat=XXXXXXXXXXXXXXXXXXXXXXXX label='' codes=[255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255] chars='/WRITE  '
+rec    2 line 2810: pat=XXXXXXXXXXXXXXXXXXXXXXXX label='' codes=[255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255, 255] chars='RESET   '
+rec    4 line 2878: pat=XXXXXXXXXXXXXXXXXXXXXX0X label='/WRITE' codes=[0, 48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='        '
+rec    8 line 3014: pat=XXXXXXXXXXXXXXXXXXXXX1XX label='RESET' codes=[0, 0, 49, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] chars='        '
+searchgroup section: ['searchgroup', 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', ' 8 ', 'XX', '', ' 9 ', 'XX', '', ' 10 ', 'XX', '', ' 11 ', 'XX', ' 0 ', 'Chan LA 0']

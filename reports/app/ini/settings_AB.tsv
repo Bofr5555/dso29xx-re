@@ -1,0 +1,1064 @@
+line	key	occ	input/dso29xxa_b/dso79xx_cab/Dso59xx.ini	input/dso29xxa_b/dso79xx_cab/default.ini
+1	Model	1	Dso59xx00	Dso59xx00
+2	AutoSavesetting	1	0	0
+3	AutoLoadsetting	1	0	0
+5	dso59left	1	-48	-48
+7	dso59top	1	-48	-48
+9	dso59width	1	15456	15456
+11	dso59height	1	8904	8904
+13	form2left	1	6132	708
+15	form2top	1	4008	2988
+17	Cp_val(ii)	1	1	1
+19	P_attn(ii)	1	1	1
+21	Div(ii)	1	3	3
+23	S_val(ii)	1	7	7
+25	VOffDex(ii)	1	128	128
+28	Cp_val(ii)	2	1	1
+30	P_attn(ii)	2	1	1
+32	Div(ii)	2	3	3
+34	S_val(ii)	2	7	7
+36	VOffDex(ii)	2	128	128
+39	Cp_val(ii)	3	1	1
+41	P_attn(ii)	3	1	1
+43	Div(ii)	3	3	3
+45	S_val(ii)	3	7	7
+47	VOffDex(ii)	3	128	128
+50	Cp_val(ii)	4	1	1
+52	P_attn(ii)	4	1	1
+54	Div(ii)	4	3	3
+56	S_val(ii)	4	7	7
+58	VOffDex(ii)	4	128	128
+61	Cp_val(ii)	5	1	1
+63	P_attn(ii)	5	1	1
+65	Div(ii)	5	3	3
+67	S_val(ii)	5	7	7
+69	VOffDex(ii)	5	128	128
+72	Cp_val(ii)	6	1	1
+74	P_attn(ii)	6	1	1
+76	Div(ii)	6	3	3
+78	S_val(ii)	6	7	7
+80	VOffDex(ii)	6	128	128
+83	Cp_val(ii)	7	1	1
+85	P_attn(ii)	7	1	1
+87	Div(ii)	7	3	3
+89	S_val(ii)	7	7	7
+91	VOffDex(ii)	7	128	128
+94	Cp_val(ii)	8	1	1
+96	P_attn(ii)	8	1	1
+98	Div(ii)	8	3	3
+100	S_val(ii)	8	7	7
+102	VOffDex(ii)	8	128	128
+105	TrigCh	1	0	0
+107	Trigsource	1	0	0
+109	TrigSlop(ACH0)	1	0	0
+111	TrigSlop(ACH1)	1	0	0
+113	TrigSlop(ACH2)	1	0	0
+115	TrigSlop(ACH3)	1	0	0
+117	TrigSlop(ACH4)	1	0	0
+119	TrigSlop(ACH5)	1	0	0
+121	TrigSlop(ACH6)	1	0	0
+123	TrigSlop(ACH7)	1	0	0
+125	TrigSlop(chlogic)	1	0	0
+127	TrigSlop(chlogic1)	1	0	0
+129	TrigSlop(chlogic2)	1	0	0
+131	TrigSlop(chlogic3)	1	0	0
+133	TrigWd1A	1	0	0
+135	TrigWd1B	1	0	0
+137	TrigWd2A	1	0	0
+139	TrigWd2B	1	0	0
+141	TrigWd3A	1	0	0
+143	TrigWd3B	1	0	0
+145	TrigWd4A	1	0	0
+147	TrigWd4B	1	0	0
+149	v_tshd	1	79	79
+151	v_tshd2	1	79	79
+153	v_tshd3	1	0	0
+155	v_tshd4	1	0	0
+158	Capture	1	2	2
+160	Depth	1	7	7
+162	onechannel	1	1	0
+164	Rate	1	8	8
+166	Rate0	1	8	8
+168	BufLen	1	1	1
+170	tridelay	1	0	0
+172	object	1	2	2
+174	Zoom	1	5	5
+176	Adjaddr	1	206	0
+178	MAdjaddr	1	0	0
+180	CursorA position	1	80	80
+182	CursorB position	1	560	560
+184	CursorT position	1	320	320
+186	Screen  position	1	20	20
+188	V1 position	1	10	10
+190	V2  position	1	242	242
+192	Chname  position	1	0	0
+194	CursorT delay	1	33554432	8000
+196	NAME_A1	1	A1	A1
+198	CHA1	1	1	1
+200	BACKCHA1	1	0	0
+202	NAME_A2	1	A2	A2
+204	CHA2	1	0	1
+206	BACKCHA2	1	0	0
+208	NAME_A3	1	A3	A3
+210	CHA3	1	1	1
+212	BACKCHA3	1	0	0
+214	NAME_A4	1	A4	A4
+216	CHA4	1	0	1
+218	BACKCHA4	1	0	0
+220	NAME_A5	1	B1A1	A5
+222	CHA5	1	1	1
+224	BACKCHA5	1	0	0
+226	NAME_A6	1	B1A2	A6
+228	CHA6	1	0	1
+230	BACKCHA6	1	0	0
+232	NAME_A7	1	B1A3	A7
+234	CHA7	1	1	1
+236	BACKCHA7	1	0	0
+238	NAME_A8	1	B1A4	A8
+240	CHA8	1	0	1
+242	BACKCHA8	1	0	0
+244	Ch_D0	1	Hex 7-0	Hex 7-0
+246	Ch_D1	1	Dec 7-0	Dec 7-0
+248	Ch_D2	1	ASCII 7-0	ASCII 7-0
+250	Ch_D3	1	Binary7-0	Binary7-0
+252	Ch_D4	1	USER0	USER0
+254	Ch_D5	1	USER1	USER1
+256	Ch_D6	1	Chan LA 0	Chan LA 0
+258	Ch_D7	1	Chan LA 1	Chan LA 1
+260	Ch_D8	1	Chan LA 2	Chan LA 2
+262	Ch_D9	1	Chan LA 3	Chan LA 3
+264	Ch_D10	1	Chan LA 4	Chan LA 4
+266	Ch_D11	1	Chan LA 5	Chan LA 5
+268	Ch_D12	1	Chan LA 6	Chan LA 6
+270	Ch_D13	1	Chan LA 7	Chan LA 7
+272	Ch_D14	1	Chan LA 8	Chan LA 8
+274	Ch_D15	1	Chan LA 9	Chan LA 9
+276	Ch_D16	1	Chan LA 10	Chan LA 10
+278	Ch_D17	1	Chan LA 11	Chan LA 11
+280	Ch_D18	1	Chan LA 12	Chan LA 12
+282	Ch_D19	1	Chan LA 13	Chan LA 13
+284	Ch_D20	1	Chan LA 14	Chan LA 14
+286	Ch_D21	1	Chan LA 15	Chan LA 15
+288	Ch_D22	1	Chan LA 16	Chan LA 16
+290	Ch_D23	1	Chan LA 17	Chan LA 17
+292	Ch_D24	1	Chan LA 18	Chan LA 18
+294	Ch_D25	1	Chan LA 19	Chan LA 19
+296	Ch_D26	1	Chan LA 20	Chan LA 20
+298	Ch_D27	1	Chan LA 21	Chan LA 21
+300	Ch_D28	1	Chan LA 22	Chan LA 22
+302	Ch_D29	1	Chan LA 23	Chan LA 23
+304	Ch_D30	1	Chan LA 24	Chan LA 24
+306	Ch_D31	1	Chan LA 25	Chan LA 25
+308	Ch_D32	1	Chan LA 26	Chan LA 26
+310	Ch_D33	1	Chan LA 27	Chan LA 27
+312	Ch_D34	1	Chan LA 28	Chan LA 28
+314	Ch_D35	1	Chan LA 29	Chan LA 29
+316	Ch_D36	1	Chan LA 30	Chan LA 30
+318	Ch_D37	1	Chan LA 31	Chan LA 31
+320	Ch_D38	1	''	''
+322	Ch_D39	1	''	''
+324	Ch_D40	1	''	''
+326	Ch_D41	1	''	''
+328	Ch_D42	1	''	''
+330	Ch_D43	1	''	''
+332	Ch_D44	1	''	''
+334	Ch_D45	1	''	''
+336	Ch_D46	1	''	''
+338	Ch_D47	1	''	''
+340	Ch_D48	1	''	''
+342	Ch_D49	1	''	''
+344	Ch_D50	1	''	''
+346	Ch_D51	1	''	''
+348	Ch_D52	1	''	''
+350	Ch_D53	1	''	''
+352	Ch_D54	1	''	''
+354	Ch_D55	1	''	''
+356	Ch_D56	1	''	''
+358	Ch_D57	1	''	''
+360	Ch_D58	1	''	''
+362	Ch_D59	1	''	''
+364	Ch_D60	1	''	''
+366	Ch_D61	1	''	''
+368	Ch_D62	1	''	''
+370	Ch_D63	1	''	''
+372	Ch_D64	1	''	''
+374	Ch_D65	1	''	''
+376	Ch_D66	1	''	''
+378	Ch_D67	1	''	''
+380	Ch_D68	1	''	''
+382	Ch_D69	1	''	''
+384	Ch_D70	1	''	''
+386	Ch_D71	1	''	''
+388	Ch_D72	1	''	''
+390	Ch_D73	1	''	''
+392	Ch_D74	1	''	''
+394	Ch_D75	1	''	''
+396	Ch_D76	1	''	''
+398	Ch_D77	1	''	''
+400	Ch_D78	1	''	''
+402	Ch_D79	1	''	''
+404	Ch_D80	1	''	''
+406	Ch_D81	1	''	''
+408	Ch_D82	1	''	''
+410	Ch_D83	1	''	''
+412	Ch_D84	1	''	''
+414	Ch_D85	1	''	''
+416	Ch_D86	1	''	''
+418	Ch_D87	1	''	''
+420	Ch_D88	1	''	''
+422	Ch_D89	1	''	''
+424	Ch_D90	1	''	''
+426	Ch_D91	1	''	''
+428	Ch_D92	1	''	''
+430	Ch_D93	1	''	''
+432	Ch_D94	1	''	''
+434	Ch_D95	1	''	''
+436	Ch_D96	1	''	''
+438	Ch_D97	1	''	''
+440	Ch_D98	1	''	''
+442	Ch_D99	1	''	''
+444	Ch_D100	1	''	''
+446	Ch_D101	1	''	''
+448	Ch_D102	1	''	''
+450	Ch_D103	1	''	''
+452	Ch_D104	1	''	''
+454	Ch_D105	1	''	''
+456	Ch_D106	1	''	''
+458	Ch_D107	1	''	''
+460	Ch_D108	1	''	''
+462	Ch_D109	1	''	''
+464	Ch_D110	1	''	''
+466	Ch_D111	1	''	''
+468	Ch_D112	1	''	''
+470	Ch_D113	1	''	''
+472	Ch_D114	1	''	''
+474	Ch_D115	1	''	''
+476	Ch_D116	1	''	''
+478	Ch_D117	1	''	''
+480	Ch_D118	1	''	''
+482	Ch_D119	1	''	''
+484	Ch_D120	1	''	''
+486	Ch_D121	1	''	''
+488	Ch_D122	1	''	''
+490	Ch_D123	1	''	''
+492	Ch_D124	1	''	''
+494	Ch_D125	1	''	''
+496	Ch_D126	1	''	''
+498	Ch_D127	1	''	''
+500	Ch_D128	1	''	''
+502	Ch_D129	1	''	''
+504	Ch_D130	1	''	''
+506	Ch_D131	1	''	''
+508	Ch_D132	1	''	''
+510	Ch_D133	1	''	''
+512	Ch_D134	1	''	''
+514	Ch_D135	1	''	''
+516	Ch_D136	1	''	''
+518	Ch_D137	1	''	''
+520	Ch_D138	1	''	''
+522	Ch_D139	1	''	''
+524	Ch_D140	1	''	''
+526	Ch_D141	1	''	''
+528	Ch_D142	1	''	''
+530	Ch_D143	1	''	''
+532	Ch_D144	1	''	''
+534	Ch_D145	1	''	''
+536	Ch_D146	1	''	''
+538	Ch_D147	1	''	''
+540	Ch_D148	1	''	''
+542	Ch_D149	1	''	''
+544	Ch_D150	1	''	''
+546	Ch_D151	1	''	''
+548	Ch_D152	1	''	''
+550	Ch_D153	1	''	''
+552	Ch_D154	1	''	''
+554	Ch_D155	1	''	''
+556	Ch_D156	1	''	''
+558	Ch_D157	1	''	''
+560	Ch_D158	1	''	''
+562	Ch_D159	1	''	''
+564	object	2	2	2
+566	Zoom	2	5	5
+568	Adjaddr	2	0	0
+570	MAdjaddr	2	0	0
+572	CursorA position	2	80	80
+574	CursorB position	2	560	560
+576	CursorT position	2	320	320
+578	Screen  position	2	0	0
+580	V1 position	2	10	10
+582	V2  position	2	242	242
+584	Chname  position	2	0	0
+586	CursorT delay	2	33554432	8000
+588	NAME_A1	2	A1	A1
+590	CHA1	2	1	1
+592	BACKCHA1	2	0	0
+594	NAME_A2	2	A2	A2
+596	CHA2	2	1	1
+598	BACKCHA2	2	0	0
+600	NAME_A3	2	A3	A3
+602	CHA3	2	1	1
+604	BACKCHA3	2	0	0
+606	NAME_A4	2	A4	A4
+608	CHA4	2	1	1
+610	BACKCHA4	2	0	0
+612	NAME_A5	2	B1A1	A5
+614	CHA5	2	1	1
+616	BACKCHA5	2	0	0
+618	NAME_A6	2	B1A2	A6
+620	CHA6	2	1	1
+622	BACKCHA6	2	0	0
+624	NAME_A7	2	B1A3	A7
+626	CHA7	2	1	1
+628	BACKCHA7	2	0	0
+630	NAME_A8	2	B1A4	A8
+632	CHA8	2	1	1
+634	BACKCHA8	2	0	0
+636	Ch_D0	2	Hex 7-0	Hex 7-0
+638	Ch_D1	2	Dec 7-0	Dec 7-0
+640	Ch_D2	2	ASCII 7-0	ASCII 7-0
+642	Ch_D3	2	Binary7-0	Binary7-0
+644	Ch_D4	2	USER0	USER0
+646	Ch_D5	2	USER1	USER1
+648	Ch_D6	2	Chan LA 0	Chan LA 0
+650	Ch_D7	2	Chan LA 1	Chan LA 1
+652	Ch_D8	2	Chan LA 2	Chan LA 2
+654	Ch_D9	2	Chan LA 3	Chan LA 3
+656	Ch_D10	2	Chan LA 4	Chan LA 4
+658	Ch_D11	2	Chan LA 5	Chan LA 5
+660	Ch_D12	2	Chan LA 6	Chan LA 6
+662	Ch_D13	2	Chan LA 7	Chan LA 7
+664	Ch_D14	2	Chan LA 8	Chan LA 8
+666	Ch_D15	2	Chan LA 9	Chan LA 9
+668	Ch_D16	2	Chan LA 10	Chan LA 10
+670	Ch_D17	2	Chan LA 11	Chan LA 11
+672	Ch_D18	2	Chan LA 12	Chan LA 12
+674	Ch_D19	2	Chan LA 13	Chan LA 13
+676	Ch_D20	2	Chan LA 14	Chan LA 14
+678	Ch_D21	2	Chan LA 15	Chan LA 15
+680	Ch_D22	2	Chan LA 16	Chan LA 16
+682	Ch_D23	2	Chan LA 17	Chan LA 17
+684	Ch_D24	2	Chan LA 18	Chan LA 18
+686	Ch_D25	2	Chan LA 19	Chan LA 19
+688	Ch_D26	2	Chan LA 20	Chan LA 20
+690	Ch_D27	2	Chan LA 21	Chan LA 21
+692	Ch_D28	2	Chan LA 22	Chan LA 22
+694	Ch_D29	2	Chan LA 23	Chan LA 23
+696	Ch_D30	2	Chan LA 24	Chan LA 24
+698	Ch_D31	2	Chan LA 25	Chan LA 25
+700	Ch_D32	2	Chan LA 26	Chan LA 26
+702	Ch_D33	2	Chan LA 27	Chan LA 27
+704	Ch_D34	2	Chan LA 28	Chan LA 28
+706	Ch_D35	2	Chan LA 29	Chan LA 29
+708	Ch_D36	2	Chan LA 30	Chan LA 30
+710	Ch_D37	2	Chan LA 31	Chan LA 31
+712	Ch_D38	2	''	''
+714	Ch_D39	2	''	''
+716	Ch_D40	2	''	''
+718	Ch_D41	2	''	''
+720	Ch_D42	2	''	''
+722	Ch_D43	2	''	''
+724	Ch_D44	2	''	''
+726	Ch_D45	2	''	''
+728	Ch_D46	2	''	''
+730	Ch_D47	2	''	''
+732	Ch_D48	2	''	''
+734	Ch_D49	2	''	''
+736	Ch_D50	2	''	''
+738	Ch_D51	2	''	''
+740	Ch_D52	2	''	''
+742	Ch_D53	2	''	''
+744	Ch_D54	2	''	''
+746	Ch_D55	2	''	''
+748	Ch_D56	2	''	''
+750	Ch_D57	2	''	''
+752	Ch_D58	2	''	''
+754	Ch_D59	2	''	''
+756	Ch_D60	2	''	''
+758	Ch_D61	2	''	''
+760	Ch_D62	2	''	''
+762	Ch_D63	2	''	''
+764	Ch_D64	2	''	''
+766	Ch_D65	2	''	''
+768	Ch_D66	2	''	''
+770	Ch_D67	2	''	''
+772	Ch_D68	2	''	''
+774	Ch_D69	2	''	''
+776	Ch_D70	2	''	''
+778	Ch_D71	2	''	''
+780	Ch_D72	2	''	''
+782	Ch_D73	2	''	''
+784	Ch_D74	2	''	''
+786	Ch_D75	2	''	''
+788	Ch_D76	2	''	''
+790	Ch_D77	2	''	''
+792	Ch_D78	2	''	''
+794	Ch_D79	2	''	''
+796	Ch_D80	2	''	''
+798	Ch_D81	2	''	''
+800	Ch_D82	2	''	''
+802	Ch_D83	2	''	''
+804	Ch_D84	2	''	''
+806	Ch_D85	2	''	''
+808	Ch_D86	2	''	''
+810	Ch_D87	2	''	''
+812	Ch_D88	2	''	''
+814	Ch_D89	2	''	''
+816	Ch_D90	2	''	''
+818	Ch_D91	2	''	''
+820	Ch_D92	2	''	''
+822	Ch_D93	2	''	''
+824	Ch_D94	2	''	''
+826	Ch_D95	2	''	''
+828	Ch_D96	2	''	''
+830	Ch_D97	2	''	''
+832	Ch_D98	2	''	''
+834	Ch_D99	2	''	''
+836	Ch_D100	2	''	''
+838	Ch_D101	2	''	''
+840	Ch_D102	2	''	''
+842	Ch_D103	2	''	''
+844	Ch_D104	2	''	''
+846	Ch_D105	2	''	''
+848	Ch_D106	2	''	''
+850	Ch_D107	2	''	''
+852	Ch_D108	2	''	''
+854	Ch_D109	2	''	''
+856	Ch_D110	2	''	''
+858	Ch_D111	2	''	''
+860	Ch_D112	2	''	''
+862	Ch_D113	2	''	''
+864	Ch_D114	2	''	''
+866	Ch_D115	2	''	''
+868	Ch_D116	2	''	''
+870	Ch_D117	2	''	''
+872	Ch_D118	2	''	''
+874	Ch_D119	2	''	''
+876	Ch_D120	2	''	''
+878	Ch_D121	2	''	''
+880	Ch_D122	2	''	''
+882	Ch_D123	2	''	''
+884	Ch_D124	2	''	''
+886	Ch_D125	2	''	''
+888	Ch_D126	2	''	''
+890	Ch_D127	2	''	''
+892	Ch_D128	2	''	''
+894	Ch_D129	2	''	''
+896	Ch_D130	2	''	''
+898	Ch_D131	2	''	''
+900	Ch_D132	2	''	''
+902	Ch_D133	2	''	''
+904	Ch_D134	2	''	''
+906	Ch_D135	2	''	''
+908	Ch_D136	2	''	''
+910	Ch_D137	2	''	''
+912	Ch_D138	2	''	''
+914	Ch_D139	2	''	''
+916	Ch_D140	2	''	''
+918	Ch_D141	2	''	''
+920	Ch_D142	2	''	''
+922	Ch_D143	2	''	''
+924	Ch_D144	2	''	''
+926	Ch_D145	2	''	''
+928	Ch_D146	2	''	''
+930	Ch_D147	2	''	''
+932	Ch_D148	2	''	''
+934	Ch_D149	2	''	''
+936	Ch_D150	2	''	''
+938	Ch_D151	2	''	''
+940	Ch_D152	2	''	''
+942	Ch_D153	2	''	''
+944	Ch_D154	2	''	''
+946	Ch_D155	2	''	''
+948	Ch_D156	2	''	''
+950	Ch_D157	2	''	''
+952	Ch_D158	2	''	''
+954	Ch_D159	2	''	''
+956	object	3	2	2
+958	Zoom	3	5	5
+960	Adjaddr	3	0	0
+962	MAdjaddr	3	0	0
+964	CursorA position	3	80	80
+966	CursorB position	3	560	560
+968	CursorT position	3	320	320
+970	Screen  position	3	0	0
+972	V1 position	3	10	10
+974	V2  position	3	242	242
+976	Chname  position	3	0	0
+978	CursorT delay	3	33554432	8000
+980	NAME_A1	3	A1	A1
+982	CHA1	3	1	1
+984	BACKCHA1	3	0	0
+986	NAME_A2	3	A2	A2
+988	CHA2	3	1	1
+990	BACKCHA2	3	0	0
+992	NAME_A3	3	A3	A3
+994	CHA3	3	1	1
+996	BACKCHA3	3	0	0
+998	NAME_A4	3	A4	A4
+1000	CHA4	3	1	1
+1002	BACKCHA4	3	0	0
+1004	NAME_A5	3	B1A1	A5
+1006	CHA5	3	1	1
+1008	BACKCHA5	3	0	0
+1010	NAME_A6	3	B1A2	A6
+1012	CHA6	3	1	1
+1014	BACKCHA6	3	0	0
+1016	NAME_A7	3	B1A3	A7
+1018	CHA7	3	1	1
+1020	BACKCHA7	3	0	0
+1022	NAME_A8	3	B1A4	A8
+1024	CHA8	3	1	1
+1026	BACKCHA8	3	0	0
+1028	Ch_D0	3	Hex 7-0	Hex 7-0
+1030	Ch_D1	3	Dec 7-0	Dec 7-0
+1032	Ch_D2	3	ASCII 7-0	ASCII 7-0
+1034	Ch_D3	3	Binary7-0	Binary7-0
+1036	Ch_D4	3	USER0	USER0
+1038	Ch_D5	3	USER1	USER1
+1040	Ch_D6	3	Chan LA 0	Chan LA 0
+1042	Ch_D7	3	Chan LA 1	Chan LA 1
+1044	Ch_D8	3	Chan LA 2	Chan LA 2
+1046	Ch_D9	3	Chan LA 3	Chan LA 3
+1048	Ch_D10	3	Chan LA 4	Chan LA 4
+1050	Ch_D11	3	Chan LA 5	Chan LA 5
+1052	Ch_D12	3	Chan LA 6	Chan LA 6
+1054	Ch_D13	3	Chan LA 7	Chan LA 7
+1056	Ch_D14	3	Chan LA 8	Chan LA 8
+1058	Ch_D15	3	Chan LA 9	Chan LA 9
+1060	Ch_D16	3	Chan LA 10	Chan LA 10
+1062	Ch_D17	3	Chan LA 11	Chan LA 11
+1064	Ch_D18	3	Chan LA 12	Chan LA 12
+1066	Ch_D19	3	Chan LA 13	Chan LA 13
+1068	Ch_D20	3	Chan LA 14	Chan LA 14
+1070	Ch_D21	3	Chan LA 15	Chan LA 15
+1072	Ch_D22	3	Chan LA 16	Chan LA 16
+1074	Ch_D23	3	Chan LA 17	Chan LA 17
+1076	Ch_D24	3	Chan LA 18	Chan LA 18
+1078	Ch_D25	3	Chan LA 19	Chan LA 19
+1080	Ch_D26	3	Chan LA 20	Chan LA 20
+1082	Ch_D27	3	Chan LA 21	Chan LA 21
+1084	Ch_D28	3	Chan LA 22	Chan LA 22
+1086	Ch_D29	3	Chan LA 23	Chan LA 23
+1088	Ch_D30	3	Chan LA 24	Chan LA 24
+1090	Ch_D31	3	Chan LA 25	Chan LA 25
+1092	Ch_D32	3	Chan LA 26	Chan LA 26
+1094	Ch_D33	3	Chan LA 27	Chan LA 27
+1096	Ch_D34	3	Chan LA 28	Chan LA 28
+1098	Ch_D35	3	Chan LA 29	Chan LA 29
+1100	Ch_D36	3	Chan LA 30	Chan LA 30
+1102	Ch_D37	3	Chan LA 31	Chan LA 31
+1104	Ch_D38	3	''	''
+1106	Ch_D39	3	''	''
+1108	Ch_D40	3	''	''
+1110	Ch_D41	3	''	''
+1112	Ch_D42	3	''	''
+1114	Ch_D43	3	''	''
+1116	Ch_D44	3	''	''
+1118	Ch_D45	3	''	''
+1120	Ch_D46	3	''	''
+1122	Ch_D47	3	''	''
+1124	Ch_D48	3	''	''
+1126	Ch_D49	3	''	''
+1128	Ch_D50	3	''	''
+1130	Ch_D51	3	''	''
+1132	Ch_D52	3	''	''
+1134	Ch_D53	3	''	''
+1136	Ch_D54	3	''	''
+1138	Ch_D55	3	''	''
+1140	Ch_D56	3	''	''
+1142	Ch_D57	3	''	''
+1144	Ch_D58	3	''	''
+1146	Ch_D59	3	''	''
+1148	Ch_D60	3	''	''
+1150	Ch_D61	3	''	''
+1152	Ch_D62	3	''	''
+1154	Ch_D63	3	''	''
+1156	Ch_D64	3	''	''
+1158	Ch_D65	3	''	''
+1160	Ch_D66	3	''	''
+1162	Ch_D67	3	''	''
+1164	Ch_D68	3	''	''
+1166	Ch_D69	3	''	''
+1168	Ch_D70	3	''	''
+1170	Ch_D71	3	''	''
+1172	Ch_D72	3	''	''
+1174	Ch_D73	3	''	''
+1176	Ch_D74	3	''	''
+1178	Ch_D75	3	''	''
+1180	Ch_D76	3	''	''
+1182	Ch_D77	3	''	''
+1184	Ch_D78	3	''	''
+1186	Ch_D79	3	''	''
+1188	Ch_D80	3	''	''
+1190	Ch_D81	3	''	''
+1192	Ch_D82	3	''	''
+1194	Ch_D83	3	''	''
+1196	Ch_D84	3	''	''
+1198	Ch_D85	3	''	''
+1200	Ch_D86	3	''	''
+1202	Ch_D87	3	''	''
+1204	Ch_D88	3	''	''
+1206	Ch_D89	3	''	''
+1208	Ch_D90	3	''	''
+1210	Ch_D91	3	''	''
+1212	Ch_D92	3	''	''
+1214	Ch_D93	3	''	''
+1216	Ch_D94	3	''	''
+1218	Ch_D95	3	''	''
+1220	Ch_D96	3	''	''
+1222	Ch_D97	3	''	''
+1224	Ch_D98	3	''	''
+1226	Ch_D99	3	''	''
+1228	Ch_D100	3	''	''
+1230	Ch_D101	3	''	''
+1232	Ch_D102	3	''	''
+1234	Ch_D103	3	''	''
+1236	Ch_D104	3	''	''
+1238	Ch_D105	3	''	''
+1240	Ch_D106	3	''	''
+1242	Ch_D107	3	''	''
+1244	Ch_D108	3	''	''
+1246	Ch_D109	3	''	''
+1248	Ch_D110	3	''	''
+1250	Ch_D111	3	''	''
+1252	Ch_D112	3	''	''
+1254	Ch_D113	3	''	''
+1256	Ch_D114	3	''	''
+1258	Ch_D115	3	''	''
+1260	Ch_D116	3	''	''
+1262	Ch_D117	3	''	''
+1264	Ch_D118	3	''	''
+1266	Ch_D119	3	''	''
+1268	Ch_D120	3	''	''
+1270	Ch_D121	3	''	''
+1272	Ch_D122	3	''	''
+1274	Ch_D123	3	''	''
+1276	Ch_D124	3	''	''
+1278	Ch_D125	3	''	''
+1280	Ch_D126	3	''	''
+1282	Ch_D127	3	''	''
+1284	Ch_D128	3	''	''
+1286	Ch_D129	3	''	''
+1288	Ch_D130	3	''	''
+1290	Ch_D131	3	''	''
+1292	Ch_D132	3	''	''
+1294	Ch_D133	3	''	''
+1296	Ch_D134	3	''	''
+1298	Ch_D135	3	''	''
+1300	Ch_D136	3	''	''
+1302	Ch_D137	3	''	''
+1304	Ch_D138	3	''	''
+1306	Ch_D139	3	''	''
+1308	Ch_D140	3	''	''
+1310	Ch_D141	3	''	''
+1312	Ch_D142	3	''	''
+1314	Ch_D143	3	''	''
+1316	Ch_D144	3	''	''
+1318	Ch_D145	3	''	''
+1320	Ch_D146	3	''	''
+1322	Ch_D147	3	''	''
+1324	Ch_D148	3	''	''
+1326	Ch_D149	3	''	''
+1328	Ch_D150	3	''	''
+1330	Ch_D151	3	''	''
+1332	Ch_D152	3	''	''
+1334	Ch_D153	3	''	''
+1336	Ch_D154	3	''	''
+1338	Ch_D155	3	''	''
+1340	Ch_D156	3	''	''
+1342	Ch_D157	3	''	''
+1344	Ch_D158	3	''	''
+1346	Ch_D159	3	''	''
+1348	object	4	2	2
+1350	Zoom	4	5	5
+1352	Adjaddr	4	0	0
+1354	MAdjaddr	4	0	0
+1356	CursorA position	4	80	80
+1358	CursorB position	4	560	560
+1360	CursorT position	4	320	320
+1362	Screen  position	4	0	0
+1364	V1 position	4	10	10
+1366	V2  position	4	242	242
+1368	Chname  position	4	0	0
+1370	CursorT delay	4	33554432	8000
+1372	NAME_A1	4	A1	A1
+1374	CHA1	4	1	1
+1376	BACKCHA1	4	0	0
+1378	NAME_A2	4	A2	A2
+1380	CHA2	4	1	1
+1382	BACKCHA2	4	0	0
+1384	NAME_A3	4	A3	A3
+1386	CHA3	4	1	1
+1388	BACKCHA3	4	0	0
+1390	NAME_A4	4	A4	A4
+1392	CHA4	4	1	1
+1394	BACKCHA4	4	0	0
+1396	NAME_A5	4	B1A1	A5
+1398	CHA5	4	1	1
+1400	BACKCHA5	4	0	0
+1402	NAME_A6	4	B1A2	A6
+1404	CHA6	4	1	1
+1406	BACKCHA6	4	0	0
+1408	NAME_A7	4	B1A3	A7
+1410	CHA7	4	1	1
+1412	BACKCHA7	4	0	0
+1414	NAME_A8	4	B1A4	A8
+1416	CHA8	4	1	1
+1418	BACKCHA8	4	0	0
+1420	Ch_D0	4	Hex 7-0	Hex 7-0
+1422	Ch_D1	4	Dec 7-0	Dec 7-0
+1424	Ch_D2	4	ASCII 7-0	ASCII 7-0
+1426	Ch_D3	4	Binary7-0	Binary7-0
+1428	Ch_D4	4	USER0	USER0
+1430	Ch_D5	4	USER1	USER1
+1432	Ch_D6	4	Chan LA 0	Chan LA 0
+1434	Ch_D7	4	Chan LA 1	Chan LA 1
+1436	Ch_D8	4	Chan LA 2	Chan LA 2
+1438	Ch_D9	4	Chan LA 3	Chan LA 3
+1440	Ch_D10	4	Chan LA 4	Chan LA 4
+1442	Ch_D11	4	Chan LA 5	Chan LA 5
+1444	Ch_D12	4	Chan LA 6	Chan LA 6
+1446	Ch_D13	4	Chan LA 7	Chan LA 7
+1448	Ch_D14	4	Chan LA 8	Chan LA 8
+1450	Ch_D15	4	Chan LA 9	Chan LA 9
+1452	Ch_D16	4	Chan LA 10	Chan LA 10
+1454	Ch_D17	4	Chan LA 11	Chan LA 11
+1456	Ch_D18	4	Chan LA 12	Chan LA 12
+1458	Ch_D19	4	Chan LA 13	Chan LA 13
+1460	Ch_D20	4	Chan LA 14	Chan LA 14
+1462	Ch_D21	4	Chan LA 15	Chan LA 15
+1464	Ch_D22	4	Chan LA 16	Chan LA 16
+1466	Ch_D23	4	Chan LA 17	Chan LA 17
+1468	Ch_D24	4	Chan LA 18	Chan LA 18
+1470	Ch_D25	4	Chan LA 19	Chan LA 19
+1472	Ch_D26	4	Chan LA 20	Chan LA 20
+1474	Ch_D27	4	Chan LA 21	Chan LA 21
+1476	Ch_D28	4	Chan LA 22	Chan LA 22
+1478	Ch_D29	4	Chan LA 23	Chan LA 23
+1480	Ch_D30	4	Chan LA 24	Chan LA 24
+1482	Ch_D31	4	Chan LA 25	Chan LA 25
+1484	Ch_D32	4	Chan LA 26	Chan LA 26
+1486	Ch_D33	4	Chan LA 27	Chan LA 27
+1488	Ch_D34	4	Chan LA 28	Chan LA 28
+1490	Ch_D35	4	Chan LA 29	Chan LA 29
+1492	Ch_D36	4	Chan LA 30	Chan LA 30
+1494	Ch_D37	4	Chan LA 31	Chan LA 31
+1496	Ch_D38	4	''	''
+1498	Ch_D39	4	''	''
+1500	Ch_D40	4	''	''
+1502	Ch_D41	4	''	''
+1504	Ch_D42	4	''	''
+1506	Ch_D43	4	''	''
+1508	Ch_D44	4	''	''
+1510	Ch_D45	4	''	''
+1512	Ch_D46	4	''	''
+1514	Ch_D47	4	''	''
+1516	Ch_D48	4	''	''
+1518	Ch_D49	4	''	''
+1520	Ch_D50	4	''	''
+1522	Ch_D51	4	''	''
+1524	Ch_D52	4	''	''
+1526	Ch_D53	4	''	''
+1528	Ch_D54	4	''	''
+1530	Ch_D55	4	''	''
+1532	Ch_D56	4	''	''
+1534	Ch_D57	4	''	''
+1536	Ch_D58	4	''	''
+1538	Ch_D59	4	''	''
+1540	Ch_D60	4	''	''
+1542	Ch_D61	4	''	''
+1544	Ch_D62	4	''	''
+1546	Ch_D63	4	''	''
+1548	Ch_D64	4	''	''
+1550	Ch_D65	4	''	''
+1552	Ch_D66	4	''	''
+1554	Ch_D67	4	''	''
+1556	Ch_D68	4	''	''
+1558	Ch_D69	4	''	''
+1560	Ch_D70	4	''	''
+1562	Ch_D71	4	''	''
+1564	Ch_D72	4	''	''
+1566	Ch_D73	4	''	''
+1568	Ch_D74	4	''	''
+1570	Ch_D75	4	''	''
+1572	Ch_D76	4	''	''
+1574	Ch_D77	4	''	''
+1576	Ch_D78	4	''	''
+1578	Ch_D79	4	''	''
+1580	Ch_D80	4	''	''
+1582	Ch_D81	4	''	''
+1584	Ch_D82	4	''	''
+1586	Ch_D83	4	''	''
+1588	Ch_D84	4	''	''
+1590	Ch_D85	4	''	''
+1592	Ch_D86	4	''	''
+1594	Ch_D87	4	''	''
+1596	Ch_D88	4	''	''
+1598	Ch_D89	4	''	''
+1600	Ch_D90	4	''	''
+1602	Ch_D91	4	''	''
+1604	Ch_D92	4	''	''
+1606	Ch_D93	4	''	''
+1608	Ch_D94	4	''	''
+1610	Ch_D95	4	''	''
+1612	Ch_D96	4	''	''
+1614	Ch_D97	4	''	''
+1616	Ch_D98	4	''	''
+1618	Ch_D99	4	''	''
+1620	Ch_D100	4	''	''
+1622	Ch_D101	4	''	''
+1624	Ch_D102	4	''	''
+1626	Ch_D103	4	''	''
+1628	Ch_D104	4	''	''
+1630	Ch_D105	4	''	''
+1632	Ch_D106	4	''	''
+1634	Ch_D107	4	''	''
+1636	Ch_D108	4	''	''
+1638	Ch_D109	4	''	''
+1640	Ch_D110	4	''	''
+1642	Ch_D111	4	''	''
+1644	Ch_D112	4	''	''
+1646	Ch_D113	4	''	''
+1648	Ch_D114	4	''	''
+1650	Ch_D115	4	''	''
+1652	Ch_D116	4	''	''
+1654	Ch_D117	4	''	''
+1656	Ch_D118	4	''	''
+1658	Ch_D119	4	''	''
+1660	Ch_D120	4	''	''
+1662	Ch_D121	4	''	''
+1664	Ch_D122	4	''	''
+1666	Ch_D123	4	''	''
+1668	Ch_D124	4	''	''
+1670	Ch_D125	4	''	''
+1672	Ch_D126	4	''	''
+1674	Ch_D127	4	''	''
+1676	Ch_D128	4	''	''
+1678	Ch_D129	4	''	''
+1680	Ch_D130	4	''	''
+1682	Ch_D131	4	''	''
+1684	Ch_D132	4	''	''
+1686	Ch_D133	4	''	''
+1688	Ch_D134	4	''	''
+1690	Ch_D135	4	''	''
+1692	Ch_D136	4	''	''
+1694	Ch_D137	4	''	''
+1696	Ch_D138	4	''	''
+1698	Ch_D139	4	''	''
+1700	Ch_D140	4	''	''
+1702	Ch_D141	4	''	''
+1704	Ch_D142	4	''	''
+1706	Ch_D143	4	''	''
+1708	Ch_D144	4	''	''
+1710	Ch_D145	4	''	''
+1712	Ch_D146	4	''	''
+1714	Ch_D147	4	''	''
+1716	Ch_D148	4	''	''
+1718	Ch_D149	4	''	''
+1720	Ch_D150	4	''	''
+1722	Ch_D151	4	''	''
+1724	Ch_D152	4	''	''
+1726	Ch_D153	4	''	''
+1728	Ch_D154	4	''	''
+1730	Ch_D155	4	''	''
+1732	Ch_D156	4	''	''
+1734	Ch_D157	4	''	''
+1736	Ch_D158	4	''	''
+1738	Ch_D159	4	''	''
+1741	User color 0	1	16777215	16777215
+1743	User color 1	1	14737632	14737632
+1745	User color 2	1	-2147483633	-2147483633
+1747	User color 3	1	8421504	8421504
+1749	User color 4	1	4210752	4210752
+1751	User color 5	1	0	0
+1753	User color 6	1	12632319	12632319
+1755	User color 7	1	8421631	8421631
+1757	User color 8	1	255	255
+1759	User color 9	1	192	192
+1761	User color 10	1	128	128
+1763	User color 11	1	64	64
+1765	User color 12	1	12640511	12640511
+1767	User color 13	1	8438015	8438015
+1769	User color 14	1	33023	33023
+1771	User color 15	1	16576	16576
+1773	User color 16	1	16576	16576
+1775	User color 17	1	4210816	4210816
+1777	User color 18	1	12648447	12648447
+1779	User color 19	1	8454143	8454143
+1781	User color 20	1	65535	65535
+1783	User color 21	1	49344	49344
+1785	User color 22	1	32896	32896
+1787	User color 23	1	16448	16448
+1789	User color 24	1	12648384	12648384
+1791	User color 25	1	8454016	8454016
+1793	User color 26	1	65280	65280
+1795	User color 27	1	49152	49152
+1797	User color 28	1	32768	32768
+1799	User color 29	1	16384	16384
+1801	User color 30	1	16777152	16777152
+1803	User color 31	1	16777088	16777088
+1805	User color 32	1	16776960	16776960
+1807	User color 33	1	12632064	12632064
+1809	User color 34	1	8421376	8421376
+1811	User color 35	1	4210688	4210688
+1813	User color 36	1	16761024	16761024
+1815	User color 37	1	16744576	16744576
+1817	User color 38	1	16711680	16711680
+1819	User color 39	1	12582912	12582912
+1821	User color 40	1	8388608	8388608
+1823	User color 41	1	4194304	4194304
+1825	User color 42	1	16761087	16761087
+1827	User color 43	1	16744703	16744703
+1829	User color 44	1	16711935	16711935
+1831	User color 45	1	12583104	12583104
+1833	User color 46	1	8388736	8388736
+1835	User color 47	1	4194368	4194368
+1837	Scolor 0	1	8421504	8421504
+1839	Scolor 1	1	16777152	16777152
+1841	Scolor 2	1	16761087	16761087
+1843	Scolor 3	1	12640511	12640511
+1845	Scolor 4	1	8421631	8421631
+1847	Scolor 5	1	255	255
+1849	Scolor 6	1	16777215	16777215
+1851	Scolor 7	1	12632256	12632256
+1853	Scolor 8	1	12632319	12632319
+1855	Scolor 9	1	255	255
+1857	Scolor 10	1	12640511	12640511
+1859	Scolor 11	1	12648447	12648447
+1861	Scolor 12	1	65535	65535
+1863	Scolor 13	1	12648384	12648384
+1865	Scolor 14	1	65280	65280
+1867	Scolor 15	1	16777152	16777152
+1869	Scolor 16	1	16776960	16776960
+1871	Scolor 17	1	16761024	16761024
+1873	Scolor 18	1	16711680	16711680
+1875	Scolor 19	1	16761087	16761087
+1877	Scolor 20	1	16711935	16711935
+1879	Scolor 21	1	8454016	8454016
+1881	Scolor 22	1	12632256	12632256
+1883	Scolor 23	1	255	255
+1885	Scolor 24	1	49344	49344
+1887	Scolor 25	1	16777088	16777088
+1889	Scolor 26	1	16761087	16761087
+1891	Scolor 27	1	14737632	14737632
+1893	Scolor 28	1	8421631	8421631
+1895	Scolor 29	1	8438015	8438015
+1897	Scolor 30	1	8454143	8454143
+1899	Scolor 31	1	8454016	8454016
+1901	Scolor 32	1	16777088	16777088
+1903	Scolor 33	1	16744703	16744703
+1905	Scolor 34	1	16761024	16761024
+1907	Scolor 35	1	16777152	16777152
+1909	Scolor 36	1	12648447	12648447
+1911	Scolor 37	1	12640511	12640511
+1913	Scolor 38	1	12632319	12632319
+1915	Scolor 39	1	16777215	16777215
+1917	Scolor 40	1	16761087	16761087
+1919	Scolor 41	1	16744576	16744576
+1921	Scolor 42	1	8454016	8454016
+1923	Scolor 43	1	16777088	16777088
+1925	Scolor 44	1	0	0
+1927	Scolor 45	1	0	0
+1929	Scolor 46	1	0	0
+1931	Scolor 47	1	0	0
+1933	Scolor 48	1	0	0
+1935	Scolor 49	1	0	0
+1937	Scolor 50	1	0	0
+1939	Scolor 51	1	0	0
+1941	Scolor 52	1	0	0
+1943	Scolor 53	1	0	0
+1945	Scolor 423	1	8438015	8438015
+1947	Scolor 424	1	65535	65535
+1949	Scolor 425	1	16776960	16776960
+1951	Scolor 426	1	16711935	16711935
+1953	Scolor 427	1	65280	65280
+1955	Scolor 428	1	14737632	14737632
+1957	Scolor 429	1	12648447	12648447
+1959	Scolor 430	1	12640511	12640511
+1961	Scolor 525	1	16761087	16761087
+1963	Scolor 526	1	16777152	16777152
+1965	Scolor 527	1	12648447	12648447
+1967	Scolor 528	1	12640511	12640511
+1969	Scolor 529	1	14737632	14737632
+1971	Scolor 530	1	255	255
+1973	Scolor 531	1	65280	65280
+1975	Scolor 532	1	12632064	12632064
+1977	Scolor(541)	1	12632256	12632256
+1979	Scolor(542)	1	8388608	8388608
+1982	Trans32	1	1	1
+1984	Trans 36	1	1	1
+1986	Trans 37	1	1	1
+1988	Trans 38	1	1	1
+1990	Trans 39	1	1	1
+1992	Trans 0	1	0	0
+1994	Trans 1	1	0	0
+1996	Trans 2	1	0	0
+1998	Trans 3	1	0	0
+2000	Trans 4	1	0	0
+2002	Trans 5	1	0	0
+2004	Trans 6	1	0	0
+2006	Trans 7	1	0	0
+2008	Trans 16	1	0	0
+2010	Trans 17	1	0	0
+2012	Trans 18	1	0	0
+2014	Trans 19	1	0	0
+2016	Trans 20	1	0	0
+2018	Trans 21	1	0	0
+2020	Trans 22	1	0	0
+2022	Trans 23	1	0	0
+2025	Trigger word0	1	XXXXXXXX	XXXXXXXX
+2027	Trigger word1	1	XXXXXXXX	XXXXXXXX
+2029	PARA_TALL_WIDE check	1	False	False
+2031	PARA_TALL_WIDE check	2	True	False
+2033	tool bar	1	False	False
+2035	status bar	1	False	False
+2037	grid	1	True	True
+2039	time	1	True	True
+2041	sample	1	False	False
+2043	sample	2	False	False
+2045	mnuInternal	1	True	True
+2047	mnurising	1	False	False
+2049	mnurising	2	False	False
+2051	data2timing	1	False	False
+2053	data2timingbyauto	1	False	False
+2055	munTiming	1	True	True
+2057	munTiming	2	False	False
+2059	munTiming	3	''	False
+2061	munTiming	4	''	False
+2063	timingline	1	True	True
+2065	timingdot	1	False	False
+2067	timinglinedot	1	False	False
+2069	thickness	1	True	True
+2071	thickness	2	False	False
+2073	thickness	3	False	False
+2075	interpolatefilter	1	False	False
+2077	timingpersistence	1	False	False
+2079	refreshscreen	1	False	False
+2081	CheckA1	1	0	0
+2083	CheckA2	1	0	0
+2085	CheckA1	2	0	0
+2087	CheckA2	2	0	0
+2089	CheckA1	3	0	0
+2091	CheckA2	3	0	0
+2093	CheckA1	4	0	0
+2095	CheckA2	4	0	0
+2097	CheckA1	5	0	0
+2099	CheckA2	5	0	0
+2101	CheckA1	6	0	0
+2103	CheckA2	6	0	0
+2105	CheckA1	7	0	0
+2107	CheckA2	7	0	0
+2109	CheckA1	8	0	0
+2111	CheckA2	8	0	0
+2113	CheckA1	9	0	0
+2115	CheckA2	9	0	0
+2117	CheckA1	10	0	0
+2119	CheckA2	10	0	0
+2121	CheckA1	11	0	0
+2123	CheckA2	11	0	0
+2125	CheckA1	12	0	0
+2127	CheckA2	12	0	0
+2129	Option1	1	True	True
+2131	Option1	2	False	False
+2133	Option1	3	False	False
+2135	Option1	4	True	True

@@ -1,0 +1,16 @@
+0x10001010|lpt_inb|unsigned char __cdecl f(unsigned short port)|LPT back end: x86 IN AL,DX (only IN instruction in the DLL, 0x1000101c)
+0x10001120|lpt_outb|unsigned char __cdecl f(unsigned short port, unsigned char val)|LPT back end: x86 OUT DX,AL (only OUT instruction, 0x1000112a)
+0x10001110|nt_outb_nop|void __cdecl f(void)|winversion==2 (NT): port write replaced by no-op
+0x10001130|delay_ms|void __cdecl f(int ms)|busy-wait on GetTickCount
+0x10001150|lpt_loopback_test|unsigned char __cdecl f(int unused, int *UIP, unsigned char *UCP)|PowerOn + data->Select loopback test, returns 1 if device present
+0x10001220|wr_reg_xA|void __cdecl f(unsigned int brd, int *UIP, unsigned char *UCP)|write device reg 0xAA/BA/CA/DA (board brd) from UCP[0x6b+brd]
+0x100012f0|wr_reg_x7|void __cdecl f(unsigned int brd, int *UIP, unsigned char *UCP)|write device reg 0xA7/B7/C7/D7 from UCP[0x6f+brd]
+0x100013c0|wr_reg_x8|void __cdecl f(unsigned int brd, int *UIP, unsigned char *UCP)|write device reg 0xA8/B8/C8/D8 from UCP[0x73+brd]
+0x10001490|wr_reg_x9|void __cdecl f(unsigned int brd, int *UIP, unsigned char *UCP)|write device reg 0xA9/B9/C9/D9 from UCP[0x77+brd]
+0x10001560|dev_set_addr|void __cdecl f(unsigned int addr, int *UIP, unsigned char *UCP)|address cycle: data=addr, ctrl 0x0C then 0x04 (nSelectIn strobe)
+0x10001bf0|detect_epp_read|unsigned int __cdecl f(int *UIP, unsigned char *UCP)|sets UCP[0x22]=1 if reads via base+4 (EPP data) work
+0x10001c30|probe_board_toggle|unsigned int __cdecl f(unsigned char brd, unsigned int portidx, char hw_epp, int *UIP, unsigned char *UCP)|toggle reg xA bit6, expect status reg x6 bit4 to follow; 0=ok(10 passes) 1=fail
+0x10001e10|read_id_reg|unsigned int __cdecl f(int *UIP, unsigned char *UCP)|read reg 0xA6 into UCP[0xb1]
+0x10001ec0|count_boards|char __cdecl f(int *UIP, unsigned char *UCP)|probe boards 3,2,1 -> 2/4/6/8
+0x10002070|dac_serial_write14|void __cdecl f(int *UIP, unsigned char *UCP, unsigned short val)|shift 14 bits LSB first through reg 0xA8 (bit6 data, bit5 clock, bit7 set)
+0x1000df20..0x1000e600|usb_* (see docs/protocol-lpt.md Appendix A)||

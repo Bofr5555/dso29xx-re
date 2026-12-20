@@ -1,0 +1,15 @@
+=== input/dso29xxa_b/dso79xx_cab/Dso59xx.ini
+triglevel at 42537
+trigseq x512 lines 42538-43561; nonzero idx: [(0, 1)]
+trigword at 43562
+records: 512 lines/record: Counter({86: 512}) end line 87594
+records 0..511 (n=512): ([('XXXXXXXX', 32)], ('110', '110', '110', '110', '110'), (('Trigger source', '0'), ('Trigger number', '1'), ('Trigger mode', '0'), ('Trigger edge', '0'), ('Trigger if', '0'), ('Trigger rate', '5')))
+following: ['Triglevelcount', '0', 'pserialTrigrate', '1', 'pmodeTrigrate', '0', 'triggroupword', '0', 'trigserialword', '0', 'trigserialmode', '0']
+=== input/dso29xxa_b/dso79xx_cab/default.ini
+triglevel at 42537
+trigseq x512 lines 42538-43561; nonzero idx: [(0, 1)]
+trigword at 43562
+records: 512 lines/record: Counter({86: 512}) end line 87594
+records 0..495 (n=496): ([('XXXXXXXX', 32)], ('110', '110', '110', '110', '110'), (('Trigger source', '0'), ('Trigger number', '1'), ('Trigger mode', '0'), ('Trigger edge', '0'), ('Trigger if', '0'), ('Trigger rate', '5')))
+records 496..511 (n=16): ([('', 32)], ('110', '110', '110', '110', '110'), (('Trigger source', '0'), ('Trigger number', '1'), ('Trigger mode', '0'), ('Trigger edge', '0'), ('Trigger if', '0'), ('Trigger rate', '5')))
+following: ['Triglevelcount', '0', 'pserialTrigrate', '1', 'pmodeTrigrate', '0', 'triggroupword', '0', 'trigserialword', '0', 'trigserialmode', '0']
